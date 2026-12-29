@@ -1,0 +1,19 @@
+# Terraform: state and settings contain secrets or personal data
+.terraform/
+.build/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+backend.hcl
+crash*.log
+
+# Keys and local files
+.env*
+*.pem
+*.key
+__pycache__/
+.DS_Store
+.idea/
+.vscode/

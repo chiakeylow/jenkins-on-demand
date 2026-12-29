@@ -1,0 +1,6 @@
+# Copy to backend.hcl (it is ignored by Git)
+bucket       = "your-terraform-state-bucket"
+key          = "jenkins/terraform.tfstate"
+region       = "ap-southeast-1"
+encrypt      = true
+use_lockfile = true

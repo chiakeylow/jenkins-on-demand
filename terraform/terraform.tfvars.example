@@ -1,0 +1,9 @@
+# Copy to terraform.tfvars (it is ignored by Git)
+cloudflare_zone  = "example.com"
+jenkins_hostname = "cicd.example.com"
+allowed_emails   = ["you@example.com"]
+
+# Optional
+# region        = "ap-southeast-1"
+# instance_type = "t3.large"
+# idle_minutes  = 30
