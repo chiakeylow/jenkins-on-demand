@@ -3,6 +3,8 @@
 Jenkins on AWS that is off until you need it. A GitHub push or a visit to its web address
 starts it. After 30 minutes with no build and no user, it stops.
 
+![How Cloudflare and AWS work together](docs/how-it-works.gif)
+
 ```mermaid
 flowchart LR
   push[GitHub push] --> api[API Gateway] --> fn[Lambda]
